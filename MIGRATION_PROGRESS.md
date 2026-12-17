@@ -236,7 +236,7 @@ npm run test:all      # unit, component and browser tests
 - Job `checks`: `npm ci`, typecheck of the app and of the tests, lint, production build, unit and component tests with the coverage report (uploaded as an artifact).
 - Job `e2e` (only when `checks` passed): Chromium and its system dependencies (the browser is cached between two pushes), then `npm run test:e2e`; the HTML report and the Playwright artifacts are uploaded when the job fails.
 - A new push on a branch cancels the run still going (`concurrency`).
-- The folder is not a git repository yet: the workflow starts running as soon as the sources are pushed to GitHub.
+- First run on `522lkia-ai/e-commerce`: green, 5 min 06 s (job `checks` 93 s, job `e2e` 207 s for the 211 Playwright tests), the coverage report uploaded as an artifact.
 
 ### Still not covered
 - The smoke test proves a page renders, not that every button works: the deep flows are only automated for the critical paths (sign in, dashboard, catalogue, orders, POS).
@@ -258,4 +258,5 @@ Six audits covered all 89 pages. Each compared the Tailwind original with React 
 - 2026-12-17: test phase opened. Vitest + React Testing Library (102 unit and component tests) and Playwright (32 browser tests on desktop and phone) added, with their config, npm scripts and a typecheck of the tests.
 - 2026-12-17: the one-off S6 smoke script is replaced by a Playwright smoke run over all 89 routes, on desktop light (1280×800) and phone dark (375×667): 178 tests, all green. The route list is read from `all_routes.ts`, so a new page is covered as soon as it enters the map.
 - 2026-12-17: GitHub Actions workflow added (`.github/workflows/ci.yml`): typecheck, lint, build, unit tests and browser tests on every push.
+- 2026-12-17: first GitHub Actions run green on `522lkia-ai/e-commerce` (run #1, 5 min 06 s): the checks job passed in 93 s, the browser job in 207 s for the 211 Playwright tests, and the coverage report was uploaded as an artifact. The workflow needed no change to pass.
 - 2026-11-30: vite.config.ts filters Rolldown's MODULE_LEVEL_DIRECTIVE warning for "use no memo" only. The React Compiler has already applied the opt-out per file (checked: opted-out views compile without the compiler runtime). The Next.js build does not emit this warning.
