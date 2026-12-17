@@ -6,3 +6,6 @@ test-results/
 tests/e2e/.auth/
 *.local
 .DS_Store
+
+# local deployment verification artifacts (screenshots, report)
+verification/
