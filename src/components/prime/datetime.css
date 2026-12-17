@@ -1,0 +1,10 @@
+/* Time row of the date-time picker (components/prime/DatePicker DateTimePicker), styled after flatpickr's default .flatpickr-time. */
+.dpt { display: flex; align-items: center; justify-content: center; gap: 0; border-top: 1px solid #e6e6e6; padding: 2px 0; font-size: 14px; color: #393939; }
+.dpt-col { display: flex; flex: 1; flex-direction: column; align-items: center; line-height: 1.6; }
+.dpt-col > span { font-variant-numeric: tabular-nums; }
+.dpt-ampm > span { cursor: default; }
+.dpt-sep { display: flex; flex-direction: column; align-items: center; width: 2%; }
+.dpt-sep > span { line-height: 1.6; }
+.dpt-btn { display: grid; place-items: center; width: 100%; height: 14px; color: rgb(57 57 57 / 0.5); font-size: 10px; }
+.dpt-btn:hover { color: #569ff7; background: #f0f0f0; }
+.dpt-btn > svg { width: 10px; height: 10px; }

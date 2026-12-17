@@ -1,0 +1,122 @@
+{
+  "project": {
+    "sourceType": "tailwind",
+    "source": "ecommerce-pos/tailwind",
+    "reactTarget": "ecommerce-pos/react",
+    "nextTarget": "ecommerce-pos/nextjs (not created)"
+  },
+  "mode": "migrate",
+  "currentStage": "done",
+  "currentModule": null,
+  "currentStep": null,
+  "stages": {
+    "S0": "done",
+    "S1": "done",
+    "S2": "done",
+    "S3": "done",
+    "S4": "done",
+    "S5": "done",
+    "S6": "done",
+    "S7": "done",
+    "S8": "done",
+    "S9": "done",
+    "S10": "done",
+    "S11": "done",
+    "S12": "done"
+  },
+  "modules": [
+    {
+      "name": "auth",
+      "pages": 7,
+      "react": "done",
+      "next": "pending"
+    },
+    {
+      "name": "dashboards",
+      "pages": 6,
+      "react": "done",
+      "next": "pending"
+    },
+    {
+      "name": "catalog",
+      "pages": 10,
+      "react": "done",
+      "next": "pending"
+    },
+    {
+      "name": "orders",
+      "pages": 9,
+      "react": "done",
+      "next": "pending"
+    },
+    {
+      "name": "customers",
+      "pages": 5,
+      "react": "done",
+      "next": "pending"
+    },
+    {
+      "name": "payments",
+      "pages": 6,
+      "react": "done",
+      "next": "pending"
+    },
+    {
+      "name": "shipping",
+      "pages": 5,
+      "react": "done",
+      "next": "pending"
+    },
+    {
+      "name": "marketing",
+      "pages": 7,
+      "react": "done",
+      "next": "pending"
+    },
+    {
+      "name": "reports",
+      "pages": 6,
+      "react": "done",
+      "next": "pending"
+    },
+    {
+      "name": "store-cms",
+      "pages": 7,
+      "react": "done",
+      "next": "pending"
+    },
+    {
+      "name": "support",
+      "pages": 5,
+      "react": "done",
+      "next": "pending"
+    },
+    {
+      "name": "access",
+      "pages": 5,
+      "react": "done",
+      "next": "pending"
+    },
+    {
+      "name": "settings",
+      "pages": 8,
+      "react": "done",
+      "next": "pending"
+    },
+    {
+      "name": "legal",
+      "pages": 2,
+      "react": "done",
+      "next": "pending"
+    },
+    {
+      "name": "pos",
+      "pages": 1,
+      "react": "done",
+      "next": "pending"
+    }
+  ],
+  "blockers": [],
+  "agentCreatedFiles": [],
+  "lastUpdated": "2026-11-25"
+}

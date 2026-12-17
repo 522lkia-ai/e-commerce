@@ -1,0 +1,3 @@
+/* Order matters: the template stylesheet declares the cascade layers, then the PrimeReact skins join them. */
+@import "./style/style.css";
+@import "./style/primereact.css";
